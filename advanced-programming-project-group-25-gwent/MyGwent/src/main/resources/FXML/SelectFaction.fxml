@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.FXMLPreGameSelectFactionMenu">
+   <children>
+      <AnchorPane layoutX="186.0" layoutY="25.0" prefHeight="340.0" prefWidth="247.0">
+         <children>
+            <Button layoutX="31.0" layoutY="47.0" mnemonicParsing="false" onMouseClicked="#monstersOnMouseClicked" prefHeight="35.0" prefWidth="175.0" text="Monsters">
+               <font>
+                  <Font name="2  Arshia" size="16.0" />
+               </font>
+               <effect>
+                  <DropShadow height="20.0" radius="9.5" spread="0.21" width="20.0">
+                     <color>
+                        <Color red="0.9078947305679321" green="0.06725145876407623" blue="0.06725145876407623" />
+                     </color>
+                  </DropShadow>
+               </effect></Button>
+            <Button layoutX="31.0" layoutY="99.0" mnemonicParsing="false" onMouseClicked="#skelligeOnMouseClicked" prefHeight="35.0" prefWidth="175.0" text="Skellige">
+               <font>
+                  <Font name="2  Arshia" size="16.0" />
+               </font>
+               <effect>
+                  <DropShadow spread="0.15">
+                     <color>
+                        <Color red="0.6973684430122375" green="0.08394249528646469" blue="0.6666971445083618" />
+                     </color>
+                  </DropShadow>
+               </effect></Button>
+            <Button layoutX="31.0" layoutY="153.0" mnemonicParsing="false" onMouseClicked="#scoiataelOnMouseClicked" prefHeight="35.0" prefWidth="175.0" text="Scoiatael">
+               <font>
+                  <Font name="2  Arshia" size="16.0" />
+               </font>
+               <effect>
+                  <DropShadow>
+                     <color>
+                        <Color red="0.09941520541906357" green="0.8947368264198303" blue="0.23196880519390106" />
+                     </color>
+                  </DropShadow>
+               </effect></Button>
+            <Button layoutX="31.0" layoutY="203.0" mnemonicParsing="false" onMouseClicked="#nilfgaardOnMouseClicked" prefHeight="35.0" prefWidth="175.0" text="Nilfgaard">
+               <font>
+                  <Font name="2  Arshia" size="16.0" />
+               </font>
+               <effect>
+                  <DropShadow spread="0.71">
+                     <color>
+                        <Color red="0.8452119827270508" green="0.9736841917037964" blue="0.11720272898674011" />
+                     </color>
+                  </DropShadow>
+               </effect></Button>
+            <Button layoutX="31.0" layoutY="256.0" mnemonicParsing="false" onMouseClicked="#northernRealmsOnMouseClicked" prefHeight="35.0" prefWidth="175.0" text="Northen Realms">
+               <font>
+                  <Font name="2  Arshia" size="16.0" />
+               </font>
+               <effect>
+                  <DropShadow spread="0.52">
+                     <color>
+                        <Color red="0.18400000035762787" green="0.6271654963493347" blue="0.800000011920929" />
+                     </color>
+                  </DropShadow>
+               </effect></Button>
+         </children>
+         <effect>
+            <InnerShadow radius="17.3275" width="50.31" />
+         </effect>
+      </AnchorPane>
+   </children>
+</AnchorPane>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="756.0" prefWidth="1344.0" stylesheets="@../CSS/style.css" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.ProfileMenuController">
+<!--   <TableView maxWidth="825.0" minWidth="700.0" prefHeight="68.0" prefWidth="700.0" styleClass="text-field" fx:id="tableView">-->
+<!--     <columns>-->
+<!--       <TableColumn prefWidth="100.0" text="Username" fx:id="usernameColumn"/>-->
+<!--       <TableColumn prefWidth="100.0" text="Nickname" fx:id="nicknameColumn"/>-->
+<!--        <TableColumn prefWidth="100.0" text="Max Score" fx:id="maxScoreColumn"/>-->
+<!--        <TableColumn prefWidth="75.0" text="Rank" fx:id="rankColumn"/>-->
+<!--        <TableColumn prefWidth="225.0" text="Number of games played" fx:id="numberOfGames"/>-->
+<!--        <TableColumn prefWidth="75.0" text="Win" fx:id="winColumn"/>-->
+<!--        <TableColumn prefWidth="75.0" text="Draw" fx:id="drawColumn"/>-->
+<!--        <TableColumn prefWidth="75.0" text="Lose" fx:id="loseColumn"/>-->
+<!--     </columns>-->
+<!--   </TableView>-->
+    <VBox alignment="CENTER" prefWidth="700.0" prefHeight="140.0">
+        <HBox prefHeight="70" prefWidth="700.0" alignment="CENTER">
+            <Label text="Username" alignment="CENTER" textAlignment="CENTER" prefWidth="100.0" styleClass="for-label"/>
+            <Label text="Nickname" alignment="CENTER" textAlignment="CENTER" prefWidth="100.0" styleClass="for-label"/>
+            <Label text="Max Score" alignment="CENTER" textAlignment="CENTER" prefWidth="100.0" styleClass="for-label"/>
+            <Label text="Rank" alignment="CENTER" textAlignment="CENTER" prefWidth="75.0" styleClass="for-label"/>
+            <Label text="Number of games played" alignment="CENTER" textAlignment="CENTER" prefWidth="225.0" styleClass="for-label"/>
+            <Label text="Win" alignment="CENTER" textAlignment="CENTER" prefWidth="75.0" styleClass="for-label"/>
+            <Label text="Draw" alignment="CENTER" textAlignment="CENTER" prefWidth="75.0" styleClass="for-label"/>
+            <Label text="Lose" alignment="CENTER" textAlignment="CENTER" prefWidth="75.0" styleClass="for-label"/>
+        </HBox>
+        <HBox prefHeight="70" prefWidth="700" alignment="CENTER">
+            <Label fx:id="usernameInfo" alignment="CENTER" textAlignment="CENTER" prefWidth="100" styleClass="for-label"/>
+            <Label fx:id="nickNameInfo" alignment="CENTER" textAlignment="CENTER" prefWidth="100" styleClass="for-label"/>
+            <Label fx:id="maxScore" alignment="CENTER" textAlignment="CENTER" prefWidth="100" styleClass="for-label"/>
+            <Label fx:id="rank" alignment="CENTER" textAlignment="CENTER" prefWidth="75" styleClass="for-label"/>
+            <Label fx:id="numberOfGamesPlayed" alignment="CENTER" textAlignment="CENTER" prefWidth="225" styleClass="for-label"/>
+            <Label fx:id="win" alignment="CENTER" textAlignment="CENTER" prefWidth="75" styleClass="for-label"/>
+            <Label fx:id="draw" alignment="CENTER" textAlignment="CENTER" prefWidth="75" styleClass="for-label"/>
+            <Label fx:id="lose" alignment="CENTER" textAlignment="CENTER" prefWidth="75" styleClass="for-label"/>
+        </HBox>
+    </VBox>
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="40">
+      <Label fx:id="username" alignment="CENTER" prefHeight="30.0" prefWidth="800.0" styleClass="text-color3" />
+      <TextField fx:id="changeUsername" alignment="CENTER" prefHeight="35.0" prefWidth="250.0" promptText="Type new username" styleClass="text-field" />
+      <Button alignment="TOP_CENTER" contentDisplay="CENTER" onMouseClicked="#changeUsername" prefHeight="10.0" prefWidth="100.0" styleClass="confirm-button" text="Confirm" />
+   </HBox>
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="40">
+      <Label fx:id="nickName" alignment="CENTER" prefHeight="30.0" prefWidth="800.0" styleClass="text-color3" />
+      <TextField fx:id="changeNickName" alignment="CENTER" prefHeight="35.0" prefWidth="250.0" promptText="Type new nickname" />
+      <Button alignment="CENTER" onMouseClicked="#changeNickName" prefHeight="10.0" prefWidth="100.0" styleClass="confirm-button" text="Confirm" />
+   </HBox>
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="40">
+      <Label fx:id="email" alignment="CENTER" prefHeight="30.0" prefWidth="800.0" styleClass="text-color3" />
+      <TextField fx:id="changeEmail" alignment="CENTER" prefHeight="35.0" prefWidth="250.0" promptText="Type new email" />
+      <Button alignment="CENTER" onMouseClicked="#changeEmail" prefHeight="46.0" prefWidth="100.0" styleClass="confirm-button" text="Confirm" />
+   </HBox>
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="40">
+      <Label fx:id="password" alignment="CENTER" prefHeight="30.0" prefWidth="510.0" styleClass="text-color3" />
+      <TextField fx:id="oldPassword" alignment="CENTER" prefHeight="35" prefWidth="250.0" promptText="Old Password" styleClass="text-color3" />
+      <TextField fx:id="changePassword" alignment="CENTER" prefHeight="35.0" prefWidth="250.0" promptText="New Password" />
+      <Button alignment="CENTER" onMouseClicked="#changePassword" prefWidth="100.0" styleClass="confirm-button" text="Confirm" />
+   </HBox>
+    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="10" >
+        <Label text="Show history of last" alignment="CENTER" styleClass="for-label2"/>
+        <TextField fx:id="number" alignment="CENTER" prefWidth="100" promptText="Number"/>
+        <Label text="games" alignment="CENTER" styleClass="for-label2" />
+        <Button alignment="CENTER" text="Show" styleClass="confirm-button" onMouseClicked="#showHistory"/>
+    </HBox>
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+      <Button alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onMouseClicked="#backToMainMenu" prefHeight="46.0" prefWidth="179.0" styleClass="logout-button" text="Back to Main Menu" textAlignment="CENTER" />
+   </HBox>
+</VBox>

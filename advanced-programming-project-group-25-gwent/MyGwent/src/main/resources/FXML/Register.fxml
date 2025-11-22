@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="647.0" prefWidth="1400.0" stylesheets="@../CSS/style.css" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.RegisterMenuController">
+    <center>
+        <VBox alignment="CENTER" maxWidth="300" spacing="10">
+            <Label prefHeight="68.0" prefWidth="300.0" text="Create an account" textAlignment="CENTER" textFill="#56d9b4" textOverrun="WORD_ELLIPSIS">
+                <font>
+                    <Font name="Baskerville Old Face" size="41.0" />
+                </font>
+            </Label>
+            <TextField fx:id="username" alignment="TOP_CENTER" promptText="Username" />
+            <PasswordField fx:id="password" alignment="CENTER" promptText="Password" />
+            <PasswordField fx:id="repeatPassword" alignment="CENTER" promptText="Repeat Password" />
+         <Button mnemonicParsing="false" onMouseClicked="#randomPassword" text="Random Password" textAlignment="CENTER" />
+            <TextField fx:id="nickName" alignment="CENTER" promptText="NickName" />
+            <TextField fx:id="email" alignment="CENTER" promptText="Email" />
+         <Label alignment="CENTER" contentDisplay="CENTER" maxHeight="400.0" maxWidth="300.0" text="Please choose a security question:" textFill="#56d9b4">
+            <font>
+               <Font name="Baskerville Old Face" size="20.0" />
+            </font>
+         </Label>
+            <ChoiceBox fx:id="securityQuestion" blendMode="SRC_ATOP" cache="true" prefHeight="26.0" prefWidth="262.0" >
+                <String fx:value="What is your favorite movie?" />
+                <String fx:value="What is your father name?" />
+                <String fx:value="What is your mother name?" />
+                <String fx:value="What is the password of your phone?" />
+            </ChoiceBox>
+            <TextField fx:id="answerOfSecurityQuestion" alignment="CENTER" promptText="Write your answer" />
+            <HBox alignment="CENTER" prefHeight="20.0" prefWidth="300.0" spacing="10">
+                <Button onMouseClicked="#register" text="Sign up" />
+                <Button onMouseClicked="#reset" prefHeight="34.0" prefWidth="67.0" text="Reset" />
+            </HBox>
+            <Button onMouseClicked="#backToLogin" prefHeight="25.0" prefWidth="178.0" text="Back to login menu" />
+        </VBox>
+    </center>
+</BorderPane>

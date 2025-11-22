@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.FXMLSaveDeckMenu">
+   <children>
+      <AnchorPane layoutX="200.0" layoutY="86.0" prefHeight="253.0" prefWidth="200.0">
+         <children>
+            <TextField fx:id="saveByNameTextField" layoutX="26.0" layoutY="43.0" promptText="enter name..." />
+            <TextField fx:id="saveByAddressTextField" layoutX="26.0" layoutY="157.0" promptText="Enter address..." />
+            <Button layoutX="74.0" layoutY="199.0" mnemonicParsing="false" onMouseClicked="#saveByAddressOnMouseClicked" text="save" />
+            <Button layoutX="74.0" layoutY="80.0" mnemonicParsing="false" onMouseClicked="#saveByNameOnMouseClicked" text="save" />
+            <Label layoutX="52.0" layoutY="14.0" prefHeight="17.0" prefWidth="102.0" text="save by name">
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+            </Label>
+            <Label layoutX="52.0" layoutY="127.0" prefHeight="17.0" prefWidth="102.0" text="save by address">
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

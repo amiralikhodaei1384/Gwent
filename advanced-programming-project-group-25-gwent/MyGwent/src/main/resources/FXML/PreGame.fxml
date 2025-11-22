@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="433.0" prefWidth="537.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.FXMLPreGameMenuController">
+   <children>
+      <Pane focusTraversable="true" layoutX="150.0" layoutY="23.0" prefHeight="379.0" prefWidth="282.0">
+         <children>
+            <Button id="showFaction" fx:id="showFaction" layoutX="73.0" layoutY="49.0" mnemonicParsing="false" onMouseClicked="#showFactionMouseClicked" prefHeight="25.0" prefWidth="118.0" text="show faction">
+               <effect>
+                  <DropShadow height="12.21" radius="8.535" spread="0.15" width="23.93">
+                     <color>
+                        <Color red="0.08869395405054092" green="0.7368420958518982" blue="0.14270630478858948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font></Button>
+            <Button layoutX="74.0" layoutY="84.0" mnemonicParsing="false" onMouseClicked="#selectCardsOnMouseClicked" prefHeight="25.0" prefWidth="118.0" text="select cards">
+               <effect>
+                  <DropShadow height="8.8" radius="9.1475" width="29.79">
+                     <color>
+                        <Color red="0.17381416261196136" green="0.8421052694320679" blue="0.11306042969226837" />
+                     </color>
+                  </DropShadow>
+               </effect>
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font></Button>
+            <Button layoutX="76.0" layoutY="125.0" mnemonicParsing="false" onMouseClicked="#showDeckOnMouseClicked" prefHeight="25.0" prefWidth="118.0" text="show deck">
+               <effect>
+                  <DropShadow height="0.0" radius="7.68" spread="0.03" width="32.72">
+                     <color>
+                        <Color red="0.7548205256462097" green="0.8026315569877625" blue="0.08546540141105652" />
+                     </color>
+                  </DropShadow>
+               </effect>
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font></Button>
+            <Button layoutX="77.0" layoutY="264.0" mnemonicParsing="false" onMouseClicked="#changeTurnOnMouseClicked" prefHeight="25.0" prefWidth="118.0" text="change turn">
+               <effect>
+                  <DropShadow height="18.07" radius="15.13" spread="0.08" width="44.45">
+                     <color>
+                        <Color red="0.8815789222717285" green="0.06530214101076126" blue="0.282975971698761" />
+                     </color>
+                  </DropShadow>
+               </effect>
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font></Button>
+            <Button layoutX="76.0" layoutY="192.0" mnemonicParsing="false" onMouseClicked="#saveDeckOnMouseClicked" prefHeight="25.0" prefWidth="118.0" text="save deck">
+               <effect>
+                  <DropShadow height="7.81" radius="7.435" spread="0.09" width="23.93">
+                     <color>
+                        <Color red="0.8552631735801697" green="0.2978902757167816" blue="0.03959551826119423" />
+                     </color>
+                  </DropShadow>
+               </effect>
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font></Button>
+            <Button layoutX="77.0" layoutY="229.0" mnemonicParsing="false" onMouseClicked="#selectFactionOnMouseClicked" prefHeight="25.0" prefWidth="118.0" text="select faction">
+               <effect>
+                  <DropShadow height="12.21" radius="7.8025">
+                     <color>
+                        <Color red="0.7631579041481018" blue="0.16535088419914246" />
+                     </color>
+                  </DropShadow>
+               </effect>
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font></Button>
+            <Button layoutX="77.0" layoutY="303.0" mnemonicParsing="false" onMouseClicked="#startGame" prefHeight="13.0" prefWidth="118.0" text="start">
+               <effect>
+                  <DropShadow height="9.28" radius="14.3975" spread="0.06" width="50.31">
+                     <color>
+                        <Color red="0.44736841320991516" green="0.01656920090317726" blue="0.03092917427420616" />
+                     </color>
+                  </DropShadow>
+               </effect>
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font></Button>
+            <Button layoutX="76.0" layoutY="158.0" mnemonicParsing="false" onMouseClicked="#loadDeckOnMouseClicked" prefHeight="25.0" prefWidth="118.0" text="load deck">
+               <effect>
+                  <DropShadow height="0.0" radius="4.75" spread="0.11">
+                     <color>
+                        <Color red="0.8026315569877625" green="0.5163224935531616" blue="0.05573830381035805" />
+                     </color>
+                  </DropShadow>
+               </effect>
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+            </Button>
+            <Button layoutX="70.0" layoutY="14.0" mnemonicParsing="false" onMouseClicked="#userInfoOnMouseClicked" prefHeight="25.0" prefWidth="124.0" text="User Info">
+               <effect>
+                  <DropShadow height="12.21" radius="12.200000000000001" spread="0.3" width="38.59">
+                     <color>
+                        <Color red="0.1351730078458786" green="0.9210526347160339" blue="0.09381091594696045" />
+                     </color>
+                  </DropShadow>
+               </effect>
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+            </Button>
+         </children>
+         <effect>
+            <InnerShadow />
+         </effect>
+      </Pane>
+   </children>
+</AnchorPane>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<BorderPane id="MainMenu" prefHeight="600.0" prefWidth="600.0"
+            xmlns="http://javafx.com/javafx/17.0.2-ea"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="view.MainMenuController" >
+   <center>
+      <VBox alignment="CENTER" spacing="30" stylesheets="@../CSS/style.css">
+         <Label text="GWENT" fx:id="label" alignment="CENTER" maxHeight="30" maxWidth="200" styleClass="text-color2" />
+         <Button maxHeight="30" maxWidth="200" text="Profile Menu" styleClass="menu-button" onMouseClicked="#goToProfileMenu" alignment="CENTER" />
+         <Button maxHeight="30" maxWidth="200" text="LeaderBoard" styleClass="menu-button" onMouseClicked="#goToScoreBoard" alignment="CENTER" />
+         <Button maxHeight="30" maxWidth="200" text="Start new game with..." styleClass="menu-button" onMouseClicked="#goToPreGameMenu" alignment="CENTER" />
+         <TextField fx:id="opponentName" maxHeight="30" maxWidth="200" promptText="Opponent Name" alignment="CENTER" />
+         <Button alignment="CENTER" text="Logout" maxWidth="100" maxHeight="10" styleClass="logout-button" onMouseClicked="#logout"/>
+      </VBox>
+   </center>
+</BorderPane>

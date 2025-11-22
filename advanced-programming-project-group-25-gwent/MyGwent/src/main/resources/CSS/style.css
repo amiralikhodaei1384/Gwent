@@ -1,0 +1,103 @@
+.text-color {
+    -fx-text-fill: #11ff00; /* Replace with your desired color */
+}
+
+.text-color2 {
+    -fx-text-fill: #17ac0c;
+}
+
+.text-color3 {
+    -fx-text-fill: #ffffff;
+}
+
+/* General button styling for menu buttons */
+.menu-button {
+    -fx-font-size: 12px;
+    -fx-padding: 10px 30px;
+    -fx-background-color: #18c8ce; /* Blue color */
+    -fx-text-fill: black; /* White text */
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.menu-button:hover {
+    -fx-background-color: #18c8ce; /* Darker blue on hover */
+}
+
+.menu-button:pressed {
+    -fx-background-color: #145a86; /* Even darker blue when pressed */
+}
+
+/* Specific styling for the logout button to differentiate it */
+.logout-button {
+    -fx-font-size: 16px;
+    -fx-padding: 10px 20px;
+    -fx-background-color: #e74c3c; /* Red color */
+    -fx-text-fill: #070000; /* White text */
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.logout-button:hover {
+    -fx-background-color: #c0392b; /* Darker red on hover */
+}
+
+.logout-button:pressed {
+    -fx-background-color: #962d22; /* Even darker red when pressed */
+}
+
+.confirm-button {
+    -fx-font-size: 16px;
+    -fx-padding: 10px 20px;
+    -fx-background-color: #e9efe9; /* Red color */
+    -fx-text-fill: #070000; /* White text */
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.confirm-button:hover {
+    -fx-background-color: #949391; /* Darker red on hover */
+}
+
+.confirm-button:pressed {
+    -fx-background-color: #7d7c7c; /* Even darker red when pressed */
+}
+
+.text-field {
+    -fx-border-color: grey;
+    -fx-border-width: 0 0 1 0; /* top, right, bottom, left */
+    -fx-background-color: transparent;
+    -fx-prompt-text-fill: white;
+    -fx-text-fill: white;
+    -fx-font-family: Andalus;
+    -fx-font-size: 17px;
+}
+
+.choice-box {
+    -fx-border-color: grey;
+    -fx-border-width: 0 0 1 0; /* top, right, bottom, left */
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-family: Andalus;
+    -fx-font-size: 17px;
+}
+.for-label {
+    -fx-font-family: Andalus;
+    -fx-font-size: 20px;
+    -fx-text-fill: #070000;
+}
+
+.for-label2 {
+    -fx-font-family: Andalus;
+    -fx-font-size: 20px;
+    -fx-text-fill: #ffff;
+}
+.promptText-property {
+    -fx-prompt-text-fill: black;
+    -fx-font-size: 35px;
+}
+
+.button {
+    -fx-font-family: Mistral;
+    -fx-font-size: 20px;
+}

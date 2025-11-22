@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="647.0" prefWidth="1400.0" stylesheets="@../CSS/style.css" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.LoginMenuController">
+    <center>
+        <VBox alignment="CENTER" cache="true" prefHeight="400.0" prefWidth="280.0" spacing="16.0">
+            <Label fx:id="label" alignment="CENTER" styleClass="text-color" text="Witcher3 Card Game">
+                <font>
+                    <Font name="DragonHunter" size="16" />
+                </font>
+            </Label>
+            <TextField fx:id="username" alignment="CENTER" maxWidth="300" promptText="Write your username" />
+            <PasswordField fx:id="password" alignment="CENTER" maxWidth="300.0" promptText="Write your password" />
+         <TextField fx:id="email" alignment="CENTER" maxWidth="300.0" minWidth="40.0" promptText="Write your email" />
+            <HBox alignment="CENTER" spacing="10">
+                <Button onMouseClicked="#login" text="Sign in" />
+                <Button onMouseClicked="#reset" text="Reset" />
+            </HBox>
+            <Button onMouseClicked="#register" text="I don't have an account!" />
+            <Button onMouseClicked="#forgetPassword" text="Forgot password?" />
+         <CheckBox mnemonicParsing="false" text="Stay logged in" textAlignment="CENTER" textFill="#56d9b4" styleClass="text-field">
+            <font>
+               <Font size="14.0" />
+            </font></CheckBox>
+        </VBox>
+    </center>
+</BorderPane>

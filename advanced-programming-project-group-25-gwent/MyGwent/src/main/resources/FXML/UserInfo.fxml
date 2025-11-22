@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.FXMLUserInfoMenuController">
+   <children>
+      <AnchorPane layoutX="151.0" layoutY="19.0" prefHeight="376.0" prefWidth="298.0">
+         <children>
+            <Label layoutX="29.0" layoutY="31.0" prefHeight="26.0" prefWidth="130.0" text="user name : ">
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label layoutX="29.0" layoutY="71.0" prefHeight="26.0" prefWidth="130.0" text="faction : ">
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label layoutX="29.0" layoutY="109.0" prefHeight="26.0" prefWidth="130.0" text="deck cards number :">
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label layoutX="29.0" layoutY="149.0" prefHeight="26.0" prefWidth="130.0" text="number of units : ">
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label layoutX="29.0" layoutY="190.0" prefHeight="26.0" prefWidth="130.0" text="number of specials : ">
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label layoutX="29.0" layoutY="303.0" prefHeight="26.0" prefWidth="130.0" text="number of heroes : ">
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label layoutX="29.0" layoutY="336.0" prefHeight="26.0" prefWidth="130.0" text="power of deck : ">
+               <font>
+                  <Font name="2  Arshia" size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label fx:id="userName" layoutX="188.0" layoutY="27.0" prefHeight="26.0" prefWidth="72.0" text="Label">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label fx:id="factionName" layoutX="188.0" layoutY="71.0" prefHeight="26.0" prefWidth="72.0" text="Label">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label fx:id="deckCardsNumber" layoutX="188.0" layoutY="109.0" prefHeight="26.0" prefWidth="72.0" text="Label">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label fx:id="deckUnitNumber" layoutX="188.0" layoutY="149.0" prefHeight="26.0" prefWidth="72.0" text="Label">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect>
+            </Label>
+            <Label fx:id="deckSpecialNumber" layoutX="188.0" layoutY="190.0" prefHeight="26.0" prefWidth="72.0" text="Label">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label fx:id="deckHeroesNumber" layoutX="188.0" layoutY="303.0" prefHeight="26.0" prefWidth="72.0" text="Label">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect></Label>
+            <Label fx:id="deckPower" layoutX="188.0" layoutY="336.0" prefHeight="26.0" prefWidth="72.0" text="Label">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect>
+            </Label>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
